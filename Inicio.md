@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](https://github.com/Alfonsolis/SINTAXIS-IDENTACION-PY/wiki/Proyecto)
+[Explicación del proyecto](./Proyecto)
